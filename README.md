@@ -36,7 +36,7 @@
 
 ### التثبيت
 
-1. نزّل الحزمة الجاهزة [store/fast-copy-for-gemini-1.6.0.zip](store/fast-copy-for-gemini-1.6.0.zip) وفكّها، أو نزّل المستودع كاملًا
+1. نزّل الحزمة الجاهزة [store/fast-copy-for-gemini-1.6.1.zip](store/fast-copy-for-gemini-1.6.1.zip) وفكّها، أو نزّل المستودع كاملًا
 2. افتح `chrome://extensions` وفعّل **وضع المطوّر** (Developer mode)
 3. اضغط **تحميل إضافة غير مضغوطة** (Load unpacked) واختر مجلد الإضافة
 4. أعد تحميل تبويب Gemini — وستعمل فورًا
@@ -74,7 +74,7 @@ This extension takes over the Copy button (large replies only) and builds **the 
 
 ### Install
 
-1. Download the ready package [store/fast-copy-for-gemini-1.6.0.zip](store/fast-copy-for-gemini-1.6.0.zip) and unzip it — or clone this repository
+1. Download the ready package [store/fast-copy-for-gemini-1.6.1.zip](store/fast-copy-for-gemini-1.6.1.zip) and unzip it — or clone this repository
 2. Open `chrome://extensions` and enable **Developer mode**
 3. Click **Load unpacked** and select the extension folder
 4. Reload your Gemini tab — it works immediately

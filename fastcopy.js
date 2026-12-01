@@ -1,5 +1,5 @@
 /*
- * Fast Copy for Gemini v1.6.0 — content script (ISOLATED world, run at document_start)
+ * Fast Copy for Gemini v1.6.1 — content script (ISOLATED world, run at document_start)
  * (اختير ISOLATED اختبارًا عمليًا: الاعتراض وكتابة الحافظة يعملان منه، مع
  *  نظافة Zone.js وعدم تلويث نطاق الصفحة)
  *
@@ -36,11 +36,21 @@
 (() => {
   if (window.__geminiFastCopyInstalled) return;
   window.__geminiFastCopyInstalled = true;
-  window.__gfcVersion = '1.6.0';
+  window.__gfcVersion = '1.6.1';
 
-  // واجهة ثنائية اللغة: قاموس يختار حسب لغة المتصفح (chrome.i18n متاح في
-  // العالم المعزول لكن القاموس مكافئ عمليًا ويُبقي كل شيء في ملف واحد)
-  const AR = (navigator.language || '').toLowerCase().startsWith('ar');
+  // واجهة ثنائية اللغة: نتبع لغة واجهة المتصفح (chrome.i18n.getUILanguage)
+  // لا navigator.language — فالأخير يعيد لغة المحتوى المفضلة وقد تختلف عن
+  // لغة الواجهة (مثل: واجهة إنجليزية وقائمة محتوى تبدأ بـar-SA)
+  let AR = false;
+  try {
+    if (chrome.i18n && typeof chrome.i18n.getUILanguage === 'function') {
+      AR = (chrome.i18n.getUILanguage() || '').toLowerCase().startsWith('ar');
+    } else {
+      AR = (navigator.language || '').toLowerCase().startsWith('ar');
+    }
+  } catch (_) {
+    AR = (navigator.language || '').toLowerCase().startsWith('ar');
+  }
   const T = AR ? {
     busy: 'جارٍ النسخ…',
     done: (ms, n, textOnly) => `تم النسخ ✓ (${n} عنصرًا · ${ms} مللي ثانية${textOnly ? ' · نص فقط' : ''})`,
