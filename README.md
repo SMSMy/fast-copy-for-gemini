@@ -48,6 +48,15 @@
 
 ## التثبيت | Install
 
+**⭐ الطريقة الموصى بها — من متجر Chrome** (تُتاح بضغطة واحدة بعد موافقة المراجعة على العنصر):
+***⭐ Recommended — from the Chrome Web Store** (one click, available once the review approves the item):*
+
+[![Install from Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-⬇_Install-1a73e8?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/icabmccbammbebhfnpeepmlkbnjgkbnk)
+*رابط العنصر: [chromewebstore.google.com/detail/…](https://chromewebstore.google.com/detail/icabmccbammbebhfnpeepmlkbnjgkbnk)*
+*Item link: [chromewebstore.google.com/detail/…](https://chromewebstore.google.com/detail/icabmccbammbebhfnpeepmlkbnjgkbnk)*
+
+**الطريقة اليدوية — تعمل الآن | Manual — works right now:**
+
 1. نزّل الحزمة الجاهزة [store/fast-copy-for-gemini-1.6.1.zip](store/fast-copy-for-gemini-1.6.1.zip) وفكّها، أو استنسخ هذا المستودع.
    *Download the ready package and unzip it — or clone this repository.*
 2. افتح `chrome://extensions` وفعّل **وضع المطوّر** (Developer mode).
