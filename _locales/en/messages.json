@@ -1,0 +1,12 @@
+{
+  "extName": {
+    "message": "Fast Copy for Gemini",
+    "description": "Extension display name"
+  },
+  "extShortName": {
+    "message": "Fast Copy"
+  },
+  "extDescr": {
+    "message": "Copy long Gemini replies instantly — no page freeze. Same formatted clipboard, built in two fast passes."
+  }
+}
