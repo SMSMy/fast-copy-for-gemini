@@ -5,7 +5,7 @@
 **نسخ فوري لردود Gemini الطويلة — بلا تجميد الصفحة**
 **Instant, freeze-free copying for long Gemini replies**
 
-[![Chrome](https://img.shields.io/badge/Chrome-MV3-1a73e8)](https://developer.chrome.com/docs/extensions/) [![Locale](https://img.shields.io/badge/العربية-English-7b4dff)](#الفكرة--the-idea) [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Chrome](https://img.shields.io/badge/Chrome-MV3-1a73e8)](https://developer.chrome.com/docs/extensions/) [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-1a73e8?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/icabmccbammbebhfnpeepmlkbnjgkbnk) [![Locale](https://img.shields.io/badge/العربية-English-7b4dff)](#الفكرة--the-idea) [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 ![مقارنة زمن النسخ — copy time comparison](docs/demo-comparison.gif)
 
